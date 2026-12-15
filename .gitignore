@@ -1,0 +1,14 @@
+# CMake / Visual Studio build output
+build/
+out/
+.vs/
+*.user
+*.suo
+*.aps
+CMakeUserPresets.json
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
